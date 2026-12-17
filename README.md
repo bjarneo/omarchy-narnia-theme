@@ -1,6 +1,6 @@
 # Narnia for Omarchy
 
-Four scenes take you from Lantern Waste to the Eastern Sea. Each 4K wallpaper has a silent intro that ends on the same view.
+Five scenes take you from Lantern Waste to the Eastern Sea. Each 4K wallpaper has a silent intro that ends on the same view.
 
 ![Lantern Waste, the wardrobe, the Wood Between the Worlds and the Eastern Sea](screenshots/narnia.webp)
 
@@ -12,6 +12,7 @@ Four scenes take you from Lantern Waste to the Eastern Sea. Each 4K wallpaper ha
 | [The Wardrobe](backgrounds/2-the-wardrobe.webp) | [The doors open onto a forest path. Sunlight spreads across the attic floor.](backgrounds/intros/2-the-wardrobe.mp4) |
 | [The Wood Between the Worlds](backgrounds/3-the-wood-between.webp) | [A stag lifts its head from a pool as sunlight reaches the moss.](backgrounds/intros/3-the-wood-between.mp4) |
 | [The Eastern Sea](backgrounds/4-the-eastern-sea.webp) | [A ship approaches the harbor below Cair Paravel at dawn.](backgrounds/intros/4-the-eastern-sea.mp4) |
+| [The Wastes of Charn](backgrounds/5-the-wastes-of-charn.webp) | [The view pulls back from a dying red sun to the ruined avenue of Charn.](backgrounds/intros/5-the-wastes-of-charn.mp4) |
 
 ## Workspace 6
 
